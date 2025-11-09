@@ -1,0 +1,48 @@
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\hibernate.cfg.xml
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.Infraestructure.deps.json
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.Infraestructure.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.Infraestructure.pdb
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.ApplicationCore.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.ApplicationCore.pdb
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.I.1D84831E.Up2Date
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\refint\DSMGen.Infraestructure.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.pdb
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\ref\DSMGen.Infraestructure.dll
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\hibernate.cfg.xml
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.Infraestructure.deps.json
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.Infraestructure.dll
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.Infraestructure.pdb
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.ApplicationCore.dll
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.ApplicationCore.pdb
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.dll
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\refint\DSMGen.Infraestructure.dll
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.pdb
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\ref\DSMGen.Infraestructure.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\hibernate.cfg.xml
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.Infraestructure.deps.json
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.Infraestructure.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.Infraestructure.pdb
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.ApplicationCore.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net8.0\DSMGen.ApplicationCore.pdb
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\refint\DSMGen.Infraestructure.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\DSMGen.Infraestructure.pdb
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net8.0\ref\DSMGen.Infraestructure.dll

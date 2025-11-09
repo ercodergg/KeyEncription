@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">@ViewBag.Error</div>
+}
+<header>
+    <a asp-area="" asp-controller="Home" asp-action="Index"><img class="icon" src="~/lib/icono.jpg" alt="SnackTalk"></a>
+    <nav>
+        <input type="text" class="buscar" placeholder="Buscar...">
+        <a class="class=" amarillo"" asp-area="" asp-controller="Home" asp-action="Index"><i class="fas fa-shopping-basket"></i></a>
+        <a asp-area="" asp-controller="Home" asp-action="Login"><button class="white">Iniciar sesión Usuario</button></a>
+        <a asp-area="" asp-controller="RestauranteLogin" asp-action="Login"><button class="white">Iniciar sesión Restaurante</button></a>
+        <a asp-area="" asp-controller="Home" asp-action="Register"><button class="amarillo">Registrar</button></a>
+        <a class="class=" amarillo"" asp-area="" asp-controller="Home" asp-action="Index"><i class="fa-solid fa-user"></i></a>
+    </nav>
+
+</header>
+<div class="login-form">
+    <form asp-action="Login" method="post">
+    <h2>Iniciar sesión</h2>
+        <label for="dni">DNI</label>
+        <input type="number" name="dni" id="dni" class="form-control" required />
+        <br>
+        <label for="pass">Contraseña</label>
+        <input type="password" name="pass" id="pass" class="form-control" required />
+        <br>
+        <button type="submit">Enviar</button>
+        <button type="reset">Borrar</button>
+    </form>
+</div>

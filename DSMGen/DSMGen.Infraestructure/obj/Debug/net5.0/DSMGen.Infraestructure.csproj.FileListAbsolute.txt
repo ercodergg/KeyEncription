@@ -1,0 +1,181 @@
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\hibernate.cfg.xml
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.deps.json
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.pdb
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\refint\DSMGen.Infraestructure.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\ref\DSMGen.Infraestructure.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\hibernate.cfg.xml
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.deps.json
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.pdb
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.I.1D84831E.Up2Date
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\refint\DSMGen.Infraestructure.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\ref\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.dll
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.pdb
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\refint\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\hibernate.cfg.xml
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.deps.json
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\PC\Downloads\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\ref\DSMGen.Infraestructure.dll
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\hibernate.cfg.xml
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.deps.json
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.dll
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.pdb
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\refint\DSMGen.Infraestructure.dll
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\PC\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\ref\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\hibernate.cfg.xml
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.deps.json
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.dll
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.pdb
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\refint\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\Usuario\Desktop\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\ref\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\hibernate.cfg.xml
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.deps.json
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.dll
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.pdb
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\refint\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\PC\Downloads\Workspace\Workspace\Workspace\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\ref\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\hibernate.cfg.xml
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.deps.json
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.dll
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.pdb
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.sourcelink.json
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\refint\DSMGen.Infraestructure.dll
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\PC\Downloads\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\ref\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\hibernate.cfg.xml
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.deps.json
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.dll
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.pdb
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.sourcelink.json
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\refint\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\Usuario\Desktop\UNI\3Curso\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\ref\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\hibernate.cfg.xml
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.deps.json
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.dll
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.pdb
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.sourcelink.json
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\refint\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\Usuario\Desktop\DSM\Trabajo-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\ref\DSMGen.Infraestructure.dll
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\hibernate.cfg.xml
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.deps.json
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.dll
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.pdb
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.sourcelink.json
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\refint\DSMGen.Infraestructure.dll
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\PC\Documents\GitHub\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\ref\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\hibernate.cfg.xml
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.deps.json
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.dll
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\bin\Debug\net5.0\DSMGen.ApplicationCore.pdb
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.sourcelink.json
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.I.1D84831E.Up2Date
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\refint\DSMGen.Infraestructure.dll
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\DSMGen.Infraestructure.pdb
+C:\Users\Usuario\Desktop\DSM\tbj-dsm\DSM_OOH4RIA\DSMGen\DSMGen.Infraestructure\obj\Debug\net5.0\ref\DSMGen.Infraestructure.dll

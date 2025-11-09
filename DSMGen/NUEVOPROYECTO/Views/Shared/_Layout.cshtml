@@ -1,0 +1,340 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="http://localhost:49126/" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - SnackTalk</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body data-dni="@TempData["DNI"]">
+
+        @RenderBody()
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Alfa Slab One", Arial, sans-serif;
+        background-color: #faffff;
+    }
+
+    header {
+        grid-area: header;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px 5%;
+        background-color: #cb0c23;
+        z-index: 1000;
+    }
+
+    .icon {
+        width: 200px;
+    }
+
+    form {
+        font-size: 0.9em;
+    }
+
+    .login-form {
+        background-color: #999999;
+        padding: 2em;
+        border-radius: 5px;
+        width: 50%;
+        color: #faffff;
+        margin: 50px auto;
+        text-align: center;
+    }
+
+        .login-form h2 {
+            font-weight: unset;
+            margin-bottom: 20px;
+        }
+
+        .login-form label {
+            display: block;
+            margin-bottom: 5px;
+            text-align: left;
+            margin-top: 0.8em;
+        }
+
+        .login-form button {
+            margin: 0.6em;
+        }
+
+    input,
+    .form-control {
+        border-radius: 15px; /* Bordes redondeados */
+        border: 1px solid #faffff; /* Borde ligero */
+        padding: 8px 10px; /* Espaciado interior */
+        margin-right: 10px; /* Espacio a la derecha del input */
+        width: 88%; /* Ancho del input */
+    }
+
+    .sidenav {
+        grid-area: sidenav;
+        background-color: #cf1022;
+        border-left: 10px solid #fbbf00;
+        padding: 1em;
+        text-align: left;
+        font-size: small;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: left;
+        justify-content: flex-start;
+        overflow-y: auto;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+        .sidenav::-webkit-scrollbar {
+            display: none;
+        }
+
+        .sidenav h3 {
+            font-size: small;
+            color: #faffff;
+        }
+
+        .sidenav button {
+            margin: 0.5em;
+            padding: 0.4em;
+        }
+
+    .container-3cuartos {
+        display: flex;
+        justify-content: flex-start;
+        padding: 3em;
+        width: calc(100% - 20%);
+        box-sizing: border-box;
+        overflow-y: auto;
+        max-height: calc(100vh - 122px);
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    body.container-detalles{
+        background-color: #cb0c23;
+        color:;
+    }
+    section.container-detalles{
+        display: flex;
+        flex-direction: row;
+        justify-content:space-evenly;
+        padding: 1em;
+        height: 100%;
+        color: #faffff;
+    }
+    section.container-detalles h1{
+            color: #fbbf00;
+    }
+    section.container-detalles img{
+            max-width:50%;
+            max-height:400px;
+    }
+    /*Versión pequeña de container-detalles*/
+    section.container-detalles-little {
+        display: flex;
+        flex-direction: row; /* Mantiene los elementos en fila */
+        justify-content: space-evenly; /* Espacia los elementos de manera uniforme */
+        align-items: center; /* Alinea verticalmente los elementos */
+        padding: 0.5em; /* Reduce el relleno general */
+        gap: 1em; /* Espaciado entre los elementos */
+        height: auto; /* Ajusta la altura para que se adapte al contenido */
+        color: #faffff; /* Color del texto */
+    }
+
+        section.container-detalles-little h1 {
+            color: #fbbf00; /* Mantiene el color del encabezado */
+            font-size: 0.8em; /* Reduce el tamaño de la fuente */
+            margin: 0.2em 0; /* Reduce los márgenes superiores e inferiores */
+        }
+
+        section.container-detalles-little img {
+            max-width: 100px; /* Tamaño fijo pequeño para la imagen */
+            max-height: 100px; /* Altura fija pequeña para la imagen */
+            margin: 0.2em; /* Espaciado pequeño alrededor de la imagen */
+            border-radius: 4px; /* Bordes ligeramente redondeados */
+        }
+
+    img.imagen-articulo {
+        max-width:40%;
+    }
+    .container-3cuartos-pantalla::-webkit-scrollbar {
+        display: none;
+    }
+    section.btns {
+        padding:1em;
+        margin:1em;
+    }
+    .grid-container {
+        display: grid;
+        grid-template-areas:
+            "header header"
+            "main sidenav";
+        grid-template-rows: auto 1fr;
+        grid-template-columns: 1fr 25%;
+        height: 100vh;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-evenly; /* Espacia los elementos del nav para ocupar todo el ancho */
+        width: 100%; /* Asegura que el nav ocupe todo el ancho del header */
+    }
+
+        nav i {
+            font-size: 1.8em; /* Tamaño del ícono */
+            color: #fbbf00;
+        }
+
+        nav input {
+            width: 60%;
+        }
+
+    button {
+        font-family: "Alfa Slab One";
+        font-weight: normal; /* Asegura que no esté en negrita */
+        color: #000000; /* Color del texto */
+        border: none; /* Elimina el borde predeterminado */
+        border-radius: 20px; /* Bordes redondeados */
+        padding: 8px 10px; /* Espaciado interior */
+        margin-left: 10px; /* Espacio entre los botones */
+        cursor: pointer; /* Cambia el cursor al pasar por encima */
+        font-size: 1em; /* Ajusta el tamaño de la fuente */
+    }
+
+    .buscar {
+        border-radius: 15px;
+        border: 1px solid #faffff;
+        padding: 10px 15px;
+        margin-right: 10px;
+        width: 50em;
+    }
+
+    .amarillo {
+        background-color: #fbbf00; /* Color de fondo amarillo */
+        color: #000000; /* Color de texto negro */
+    }
+    button.amarillo:focus{
+        background-color:darkorange;
+    }
+    .blanco {
+        background-color: #ffffff; /* Color de fondo blanco */
+        color: #000000; /* Color de texto negro */
+    }
+
+    .azul {
+        background-color: #2b78e4; /* Color de fondo azul */
+        color: #faffff; /* Color de texto blanco */
+    }
+
+    .rojo {
+        background-color: #e61227; /* Color de fondo rojo */
+        color: #ffffff; /* Color de texto blanco */
+    }
+
+    .cards {
+        flex-grow: 1;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 3em;
+    }
+
+    .card img {
+        width: 98%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .card h2 {
+        color: #cf1022;
+        margin: 5px 0;
+        font-style: italic;
+        font-weight: normal;
+    }
+
+    .card p {
+        display: flex;
+        align-items: center;
+        margin-top: 0.8em;
+    }
+
+        .card p i {
+            margin-right: 8px;
+            font-size: 1.2em;
+        }
+
+    .cards {
+        flex-grow: 1;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 3em;
+    }
+
+    .card, .card-encamino {
+        max-width: 13em;
+        height: max-content;
+        background-color: #fbbf00;
+        color: #faffff;
+        border-radius: 8px;
+        padding: 1em;
+        display: flex;
+        flex-direction: column;
+        text-align: left;
+        font-size: 1.2em;
+        overflow: hidden;
+    }
+
+    .container-3cuartos {
+        display: flex;
+        justify-content: flex-start;
+        padding: 3em;
+        width: calc(100% - 20%);
+        box-sizing: border-box;
+        overflow-y: auto;
+        max-height: calc(100vh - 122px);
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .container-3cuartos-pantalla::-webkit-scrollbar {
+        display: none;
+    }
+
+    .sidecard {
+        width: 70%;
+        height: auto;
+        background-color: #faffff;
+        border-radius: 8px;
+        padding: 1em;
+        margin: 0.5em;
+    }
+
+        .sidecard h3 {
+            color: #faffff;
+            font-size: larger;
+            text-align: left;
+            font-weight: normal;
+        }
+
+        .sidecard h2 {
+            font-size: large;
+            color: #fbbf00;
+            text-align: left;
+            font-style: italic;
+            font-weight: normal;
+        }
+
+</style>
+</html>

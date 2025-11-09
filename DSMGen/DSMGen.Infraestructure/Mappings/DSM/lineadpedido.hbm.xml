@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+		<hibernate-mapping xmlns="urn:nhibernate-mapping-2.2"
+		                   assembly="DSMGen.Infraestructure"
+		                   namespace="DSMGen.Infraestructure.EN.DSM">
+		    
+		    
+			
+				<class name="LineadPedidoNH" table="LineadPedido"> 
+				  	
+						<id name="Id" column="idLineadPedido" type="integer"> 
+							<generator class="hilo"/>
+						</id>
+			
+					
+					<property name="Cantidad" type="integer"> 
+						<column name="cantidad"  not-null="true"/>
+					</property>
+					<property name="Elemento" type="string"> 
+						<column name="elemento"  not-null="true"/>
+					</property>
+					<property name="Importe" type="integer"> 
+						<column name="importe"  not-null="true"/>
+					</property>
+			
+			
+			
+			
+			
+			
+		  			
+						<many-to-one name="Articulo" class="DSMGen.Infraestructure.EN.DSM.ArticuloNH" >	
+								<column name="FK_idArticulo_idArticulo_0"/> 
+						</many-to-one>
+											 					
+			
+		  			
+						<many-to-one name="Pedido" class="DSMGen.Infraestructure.EN.DSM.PedidoNH" >	
+								<column name="FK_idPedido_idPedido"/> 
+						</many-to-one>
+											 					
+					
+					
+					
+					
+					
+					
+		
+		 </class>	
+		  
+		  <query name="LineadPedidoNHReadAllHQL">from LineadPedidoNH</query>
+		</hibernate-mapping>
+	

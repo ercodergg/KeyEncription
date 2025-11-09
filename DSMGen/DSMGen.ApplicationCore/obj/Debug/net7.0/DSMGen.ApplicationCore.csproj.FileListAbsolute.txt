@@ -1,0 +1,5 @@
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net7.0\DSMGen.ApplicationCore.csproj.AssemblyReference.cache
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net7.0\DSMGen.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net7.0\DSMGen.ApplicationCore.AssemblyInfoInputs.cache
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net7.0\DSMGen.ApplicationCore.AssemblyInfo.cs
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net7.0\DSMGen.ApplicationCore.csproj.CoreCompileInputs.cache

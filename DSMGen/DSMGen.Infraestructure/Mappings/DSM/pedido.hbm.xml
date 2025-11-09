@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+		<hibernate-mapping xmlns="urn:nhibernate-mapping-2.2"
+		                   assembly="DSMGen.Infraestructure"
+		                   namespace="DSMGen.Infraestructure.EN.DSM">
+		    
+		    
+			
+				<class name="PedidoNH" table="Pedido"> 
+				  	
+						<id name="Id" column="idPedido" type="integer"> 
+							<generator class="hilo"/>
+						</id>
+			
+					
+					<property name="Precio" type="float"> 
+						<column name="precio"  not-null="true"/>
+					</property>
+					<property name="FechaCreacion" type="date"> 
+						<column name="fechaCreacion"  not-null="true"/>
+					</property>
+					<property name="DireccionEntrega" type="string"> 
+						<column name="direccionEntrega"  not-null="true"/>
+					</property>
+					<property name="Estado" > 
+						<column name="estado"  not-null="true"/>
+					</property>
+			
+			
+			
+			
+			
+			
+			
+		  			
+						<bag name="LineadPedido" cascade="delete">
+							<key>
+							
+								
+								<column name="FK_idPedido_idPedido"/>
+					      	</key>
+							<one-to-many class="DSMGen.Infraestructure.EN.DSM.LineadPedidoNH"/>
+					    </bag>
+					
+			
+		  			
+						<many-to-one name="Restaurante" class="DSMGen.Infraestructure.EN.DSM.RestauranteNH" >	
+								<column name="FK_idRestaurante_idRestaurante"/> 
+						</many-to-one>
+											 					
+			
+		  			
+					
+							   <one-to-one name="Usuario" class="DSMGen.Infraestructure.EN.DSM.UsuarioNH" property-ref="Cesta" />							
+					 
+						
+			
+		  			
+						<many-to-one name="Usuario_0" class="DSMGen.Infraestructure.EN.DSM.UsuarioNH" >	
+								<column name="FK_idUsuario_idUsuario_0"/> 
+						</many-to-one>
+											 					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+		
+		 </class>	
+		  
+		  <query name="PedidoNHReadAllHQL">from PedidoNH</query>
+		  <query name="PedidoNHgetPedidosUsuHQL"><![CDATA[select ped FROM PedidoNH as ped inner join ped.Usuario as us where us.Dni = :p_dni]]></query>
+		  <query name="PedidoNHgetEstadoPedidoHQL"><![CDATA[Select pedi FROM PedidoNH as pedi where pedi.Estado = :p_estado]]></query>
+		</hibernate-mapping>
+	

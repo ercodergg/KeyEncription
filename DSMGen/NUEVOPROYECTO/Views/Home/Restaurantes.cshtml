@@ -1,0 +1,66 @@
+﻿@model IEnumerable<DSMGen.ApplicationCore.EN.DSM.RestauranteEN>
+@{
+    ViewData["Title"] = "Home Page";
+}
+<div class="grid-container">
+    <header>
+        <a asp-area="" asp-controller="Home" asp-action="Index"><img class="icon" src="~/lib/icono.jpg" alt="SnackTalk"></a>
+        <!--
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        -->
+        <nav>
+            <input type="text" id="busqueda" name="busqueda" class="buscar" placeholder="Buscar..." />
+            <a  asp-area="" asp-controller="Home" asp-action="Cesta"><i class="fas fa-shopping-basket"></i></a>
+            <a  asp-area="" asp-controller="Home" asp-action="Index"><i class="fas fa-home"></i></a>
+            <a asp-area="" asp-controller="Home" asp-action="Usuario"><i class="fa-solid fa-user"></i></a>
+            <a  onclick="Logout()"><i class="fa fa-sign-out-alt"></i></a>
+        </nav>
+    </header>
+    <main role="main" class="container-3cuartos">
+        <div id="resultado-busqueda" class="cards">
+            @if (Model != null && Model.Any())
+            {
+                @foreach (var item in Model)
+                {
+                    <a asp-controller="Home" asp-action="Details" asp-route-id="@item.Id">
+                        <div class="card" name=@item.Nombre>
+                            <h2 id="nombre_item">@Html.DisplayFor(modelItem => item.Nombre)</h2>
+                            <img src="http://localhost:49126/images/@(item.Id + ".jpg")" alt="Imagen de @item.Id">
+                            <p><i class="fa-solid fa-location-dot"></i> @Html.DisplayFor(modelItem => item.Direccion)</p>
+                            <p id="tipocomida"><i class="fa-solid fa-utensils"></i> @Html.DisplayFor(modelItem => item.TipoCocina)</p>
+                            <p><i class="fa-solid fa-phone"></i> @Html.DisplayFor(modelItem => item.Telefono)</p>
+
+                        </div>
+                    </a>
+                }
+
+            }
+            else
+            {
+                <h2>No se encontraron resultados para tu búsqueda.</h2>
+            }
+            </div>
+    </main>
+    <aside class="sidenav">
+        <h3>Modo</h3>
+        <button class="amarillo">Establecimientos</button>
+        <button class="white"><a style="color:black; text-decoration: none;" asp-controller="Home" asp-action="Index_R">Comida</a></button>
+        <h3>Filtros populares</h3>
+        <button class="white">Pizza</button>
+        <button class="amarillo">Burguer</button>
+        <h3>Otros filtros</h3>
+        <button id="filtro" class="white" onclick="aplicarFiltro()">Española</button>
+        <button id="filtro" class="white" onclick="aplicarFiltro()">Americana</button>
+        <button id="filtro" class="white" onclick="aplicarFiltro()">Vegana</button>
+        <button id="filtro" class="white" onclick="aplicarFiltro()">Japonesa</button>
+        <button id="filtro" class="white" onclick="aplicarFiltro()">Mediterránea</button>
+    </aside>
+</div>
+</div>
+
+
+
+

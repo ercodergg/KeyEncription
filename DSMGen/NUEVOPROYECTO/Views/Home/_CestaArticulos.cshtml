@@ -1,0 +1,18 @@
+﻿@model IEnumerable<DSMGen.ApplicationCore.EN.DSM.ArticuloEN>
+
+@if (Model != null && Model.Any())
+{
+    foreach (var item in Model)
+    {
+        <section class="container-detalles-little">
+            <img src="http://localhost:49126/images/@(item.Id + ".jpg")" alt="Imagen de @item.Nombre">
+            <h1>@item.Nombre</h1>
+            <p>@item.Descripcion</p>
+            <p>Precio: @item.Pvp €</p>
+        </section>
+    }
+}
+else
+{
+    <p>No hay artículos en tu cesta.</p>
+}

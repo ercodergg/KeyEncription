@@ -1,0 +1,36 @@
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.csproj.AssemblyReference.cache
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.AssemblyInfoInputs.cache
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.AssemblyInfo.cs
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.csproj.CoreCompileInputs.cache
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\bin\Debug\net8.0\DSMGen.ApplicationCore.deps.json
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\bin\Debug\net8.0\DSMGen.ApplicationCore.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\bin\Debug\net8.0\DSMGen.ApplicationCore.pdb
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\refint\DSMGen.ApplicationCore.dll
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.pdb
+C:\onedrive\OneDrive - UNIVERSIDAD ALICANTE\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\ref\DSMGen.ApplicationCore.dll
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\bin\Debug\net8.0\DSMGen.ApplicationCore.deps.json
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\bin\Debug\net8.0\DSMGen.ApplicationCore.dll
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\bin\Debug\net8.0\DSMGen.ApplicationCore.pdb
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.csproj.AssemblyReference.cache
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.AssemblyInfoInputs.cache
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.AssemblyInfo.cs
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.csproj.CoreCompileInputs.cache
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.dll
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\refint\DSMGen.ApplicationCore.dll
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.pdb
+C:\Users\alumno\Downloads\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\ref\DSMGen.ApplicationCore.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\bin\Debug\net8.0\DSMGen.ApplicationCore.deps.json
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\bin\Debug\net8.0\DSMGen.ApplicationCore.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\bin\Debug\net8.0\DSMGen.ApplicationCore.pdb
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.csproj.AssemblyReference.cache
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.AssemblyInfoInputs.cache
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.AssemblyInfo.cs
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.csproj.CoreCompileInputs.cache
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\refint\DSMGen.ApplicationCore.dll
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\DSMGen.ApplicationCore.pdb
+C:\Users\tomas\Downloads\DSM 3\DSM\2024\Practicas\Workspace\DSMGen\DSMGen.ApplicationCore\obj\Debug\net8.0\ref\DSMGen.ApplicationCore.dll

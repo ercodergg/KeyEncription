@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+		<hibernate-mapping xmlns="urn:nhibernate-mapping-2.2"
+		                   assembly="DSMGen.Infraestructure"
+		                   namespace="DSMGen.Infraestructure.EN.DSM">
+		    
+		    
+			
+				<class name="RestauranteNH" table="Restaurante"> 
+				  	
+						<id name="Id" column="idRestaurante" type="integer"> 
+							<generator class="hilo"/>
+						</id>
+			
+					
+					<property name="Nombre" type="string"> 
+						<column name="nombre"  not-null="true"/>
+					</property>
+					<property name="Direccion" type="string"> 
+						<column name="direccion"  not-null="true"/>
+					</property>
+					<property name="TipoCocina" type="string"> 
+						<column name="tipoCocina"  not-null="true"/>
+					</property>
+					<property name="CorreoElectronico" type="string"> 
+						<column name="correoElectronico"  not-null="true"/>
+					</property>
+					<property name="Telefono" type="integer"> 
+						<column name="telefono"  not-null="true"/>
+					</property>
+			
+			
+			
+			
+			
+			
+			
+			
+		  			
+						<bag name="Comentario" >
+							<key>
+							
+								
+								<column name="FK_idRestaurante_idRestaurante"/>
+					      	</key>
+							<one-to-many class="DSMGen.Infraestructure.EN.DSM.ComentarioNH"/>
+					    </bag>
+					
+			
+		  			
+						<bag name="Articulo" >
+							<key>
+							
+								
+								<column name="FK_idRestaurante_idRestaurante"/>
+					      	</key>
+							<one-to-many class="DSMGen.Infraestructure.EN.DSM.ArticuloNH"/>
+					    </bag>
+					
+			
+		  			
+						<bag name="Pedido" >
+							<key>
+							
+								
+								<column name="FK_idRestaurante_idRestaurante"/>
+					      	</key>
+							<one-to-many class="DSMGen.Infraestructure.EN.DSM.PedidoNH"/>
+					    </bag>
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+		
+		 </class>	
+		  
+		  <query name="RestauranteNHReadAllHQL">from RestauranteNH</query>
+		</hibernate-mapping>
+	

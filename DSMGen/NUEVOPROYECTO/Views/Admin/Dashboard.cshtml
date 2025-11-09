@@ -1,0 +1,93 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="/">
+            <img class="icon" src="~/lib/icono.jpg" alt="SnackTalk">
+        </a>
+    </header>
+
+    <main class="container">
+        <div class="dashboard-section">
+            <h2>Panel de Administración</h2>
+            <div class="button-group">
+                <a href="/Articulo/Index" class="dashboard-button">Gestión de Artículos</a>
+                <a href="/Restaurante/Index" class="dashboard-button">Gestión de Restaurantes</a>
+                <a href="/Pedido/Index" class="dashboard-button">Gestión de Pedidos</a>
+                <a href="/Usuario/Index" class="dashboard-button">Gestión de Usuarios</a>
+            </div>
+        </div>
+    </main>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Alfa Slab One", Arial, sans-serif;
+            background-color: #faffff;
+        }
+
+        header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #cb0c23;
+            padding: 20px;
+        }
+
+        .icon {
+            width: 150px;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .dashboard-section h2 {
+            text-align: center;
+            color: #cb0c23;
+            margin-bottom: 20px;
+        }
+
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .dashboard-button {
+            padding: 15px 30px;
+            background-color: #fbbf00;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1em;
+            text-align: center;
+            width: 100%;
+            max-width: 300px;
+            transition: background-color 0.3s ease;
+        }
+
+            .dashboard-button:hover {
+                background-color: #cb0c23;
+            }
+    </style>
+</body>
+</html>

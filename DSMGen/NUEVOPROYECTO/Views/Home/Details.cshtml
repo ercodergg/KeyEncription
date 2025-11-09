@@ -1,0 +1,36 @@
+﻿@model NUEVOPROYECTO.Models.ArticuloViewModel
+
+<header>
+    <a asp-area="" asp-controller="Home" asp-action="Index"><img class="icon" src="~/lib/icono.jpg" alt="SnackTalk"></a>
+    <!--
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+            aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    -->
+    <nav>
+        <input type="text" id="busqueda" name="busqueda" class="buscar" placeholder="Buscar..." />
+        <a asp-area="" asp-controller="Home" asp-action="Cesta"><i class="fas fa-shopping-basket"></i></a>
+        <a  amarillo"" asp-area="" asp-controller="Home" asp-action="Index_R"><i class="fas fa-home"></i></a>
+        <a  amarillo"" asp-area="" asp-controller="Home" asp-action="Usuario"><i class="fa-solid fa-user"></i></a>
+        <a onclick="Logout()"><i class="fa fa-sign-out-alt"></i></a>
+    </nav>
+</header>
+<body class="container-detalles">
+    <main role="main">
+        <section class="container-detalles" >
+            <img src="http://localhost:49126/images/@(Model.Id + ".jpg")" alt="Imagen de @Model.Nombre">
+            <div class="descripcion-articulo">
+                <h1>@Model.Nombre</h1>
+                <p>@Model.Descripcion</p>
+                <p>Precio: @Model.Pvp€</p>
+                <p>Categoría: @Model.CategoriaId</p>
+                <p>Restaurante: @Model.RestauranteId</p>
+                <section class="btns">
+                    <button class="amarillo" onclick="añadirACesta(@Model.Id, @Model.Pvp)"><i class="fas fa-shopping-basket"></i> Añadir a la cesta</button>
+                </section>
+            </div>
+        </section>
+
+    </main>
+</body>

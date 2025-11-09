@@ -1,0 +1,162 @@
+﻿@model IEnumerable<NUEVOPROYECTO.Models.ArticuloViewModel>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestión de Artículos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="/">
+            <img class="icon" src="~/lib/icono.jpg" alt="SnackTalk">
+        </a>
+        <nav>
+            <a href="/Restaurante/Details/@ViewBag.RestauranteId">
+                <button class="nav-button">Detalles del Restaurante</button>
+            </a>
+            <a href="/Pedido/Index/@ViewBag.RestauranteId">
+                <button class="nav-button">Pedidos</button>
+            </a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="gestion-section">
+            <h2>Gestión de Artículos</h2>
+            <a asp-action="Create" asp-route-id="@ViewBag.RestauranteId" class="create-button">Crear Nuevo Artículo</a>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Descripción</th>
+                        <th>Precio</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var articulo in Model)
+                    {
+                        <tr>
+                            <td>@articulo.Nombre</td>
+                            <td>@articulo.Descripcion</td>
+                            <td>@articulo.Pvp €</td>
+                            <td>
+                                <a asp-action="Edit" asp-route-id="@articulo.Id" class="edit-button">Editar</a>
+                                <a asp-action="Delete" asp-route-id="@articulo.Id" class="delete-button" onclick="return confirm('¿Estás seguro de eliminar este artículo?');">Eliminar</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <style>
+        /* General Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Alfa Slab One", Arial, sans-serif;
+            background-color: #faffff;
+        }
+
+        header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #cb0c23;
+            padding: 20px;
+        }
+
+        .icon {
+            width: 150px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .nav-button {
+            font-size: 1em;
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            background-color: #ffffff;
+            color: #000000;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+            .nav-button:hover {
+                background-color: #fbbf00;
+                color: #ffffff;
+            }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .gestion-section {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .create-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #fbbf00;
+            color: #ffffff;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-bottom: 15px;
+            transition: background-color 0.3s ease;
+        }
+
+            .create-button:hover {
+                background-color: #cb0c23;
+            }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #fbbf00;
+            color: #ffffff;
+        }
+
+        .edit-button, .delete-button {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin: 5px;
+            color: #ffffff;
+        }
+
+        .edit-button {
+            background-color: #2b78e4;
+        }
+
+        .delete-button {
+            background-color: #cb0c23;
+        }
+    </style>
+</body>
+</html>

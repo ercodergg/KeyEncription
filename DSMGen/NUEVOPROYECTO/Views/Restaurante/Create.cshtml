@@ -1,0 +1,199 @@
+﻿@model WebApplication1.Models.RestauranteViewModel
+
+@{
+    ViewData["Title"] = "Crear Restaurante";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crear Restaurante</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="/">
+            <img class="icon" src="~/lib/icono.jpg" alt="SnackTalk">
+        </a>
+        <nav>
+            <a href="/Pedido/Index"><button class="nav-button">Pedidos</button></a>
+            <a href="/Articulo/Index"><button class="nav-button">Artículos</button></a>
+            <a href="/Restaurante/Index"><button class="nav-button">Restaurantes</button></a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="form-section">
+            <h2>Crear Restaurante</h2>
+            <form asp-action="Create" class="form">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="form-group">
+                    <label asp-for="Nombre" class="control-label">Nombre del Restaurante:</label>
+                    <input asp-for="Nombre" class="form-control" placeholder="Ej: Restaurante ABC" />
+                    <span asp-validation-for="Nombre" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="Direccion" class="control-label">Dirección:</label>
+                    <input asp-for="Direccion" class="form-control" placeholder="Ej: Calle 123, Ciudad" />
+                    <span asp-validation-for="Direccion" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="TipoCocina" class="control-label">Tipo de Cocina:</label>
+                    <input asp-for="TipoCocina" class="form-control" placeholder="Ej: Italiana, Japonesa" />
+                    <span asp-validation-for="TipoCocina" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="CorreoElectronico" class="control-label">Correo Electrónico:</label>
+                    <input asp-for="CorreoElectronico" class="form-control" placeholder="Ej: email@dominio.com" />
+                    <span asp-validation-for="CorreoElectronico" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="Telefono" class="control-label">Teléfono:</label>
+                    <input asp-for="Telefono" class="form-control" placeholder="Ej: 123456789" />
+                    <span asp-validation-for="Telefono" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="form-button">Crear Restaurante</button>
+                </div>
+            </form>
+        </div>
+        <div class="back-section">
+            <a asp-action="Index" class="back-button">Volver a la Lista</a>
+        </div>
+    </main>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Alfa Slab One", Arial, sans-serif;
+            background-color: #faffff;
+        }
+
+        header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #cb0c23;
+            padding: 20px;
+        }
+
+        .icon {
+            width: 150px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .nav-button {
+            font-size: 1em;
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            background-color: #ffffff;
+            color: #000000;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+            .nav-button:hover {
+                background-color: #fbbf00;
+                color: #ffffff;
+            }
+
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-section h2 {
+            text-align: center;
+            color: #cb0c23;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+            .form-group label {
+                display: block;
+                margin-bottom: 5px;
+                font-size: 1em;
+                color: #333333;
+            }
+
+            .form-group input {
+                width: 100%;
+                padding: 10px;
+                border: 2px solid #cb0c23;
+                border-radius: 5px;
+                font-size: 1em;
+                color: #333333;
+            }
+
+        .form-button {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #cb0c23;
+            color: #ffffff;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+            .form-button:hover {
+                background-color: #a30a1e;
+            }
+
+        .text-danger {
+            color: red;
+            font-size: 0.9em;
+        }
+
+        .back-section {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .back-button {
+            text-decoration: none;
+            padding: 10px 20px;
+            border: 2px solid #cb0c23;
+            border-radius: 5px;
+            color: #cb0c23;
+            font-size: 1em;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+            .back-button:hover {
+                background-color: #cb0c23;
+                color: #ffffff;
+            }
+    </style>
+</body>
+</html>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

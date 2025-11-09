@@ -1,0 +1,170 @@
+﻿@model NUEVOPROYECTO.Models.FiltrarArticulosViewModel
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filtrar Artículos por Restaurante</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="/">
+            <img class="icon" src="~/lib/icono.jpg" alt="SnackTalk">
+        </a>
+        <nav>
+            <a href="/Pedido/Index"><button class="nav-button">Pedidos</button></a>
+            <a href="/Articulo/Index"><button class="nav-button">Artículos</button></a>
+            <a href="/Restaurante/Index"><button class="nav-button">Restaurantes</button></a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="filter-section">
+            <h2>Buscar Artículos por Restaurante</h2>
+            <form method="get" action="/Articulo/FiltrarPorRestaurante">
+                <label for="restaurante">Seleccione un Restaurante:</label>
+                <select name="restauranteId" id="restaurante" onchange="this.form.submit()">
+                    <option value="">-- Todos los Restaurantes --</option>
+                    @foreach (var restaurante in Model.Restaurantes)
+                    {
+                        if (Model.RestauranteSeleccionadoId.HasValue && Model.RestauranteSeleccionadoId.Value == restaurante.Id)
+                        {
+                            <option value="@restaurante.Id" selected="selected">
+                                @restaurante.Nombre
+                            </option>
+                        }
+                        else
+                        {
+                            <option value="@restaurante.Id">
+                                @restaurante.Nombre
+                            </option>
+                        }
+                    }
+                </select>
+            </form>
+        </div>
+
+        <div class="articles-section">
+            @if (Model.Articulos.Any())
+            {
+                <ul>
+                    @foreach (var articulo in Model.Articulos)
+                    {
+                        <li class="article-card">
+                            <h3>@articulo.Nombre</h3>
+                            <p><strong>Precio:</strong> @articulo.Pvp €</p>
+                            <p><strong>Descripción:</strong> @articulo.Descripcion</p>
+                        </li>
+                    }
+                </ul>
+            }
+            else
+            {
+                <p>No se encontraron artículos para este restaurante.</p>
+            }
+        </div>
+    </main>
+
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Alfa Slab One", Arial, sans-serif;
+            background-color: #faffff;
+        }
+
+        header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #cb0c23;
+            padding: 20px;
+        }
+
+        .icon {
+            width: 150px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .nav-button {
+            font-size: 1em;
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            background-color: #ffffff;
+            color: #000000;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+            .nav-button:hover {
+                background-color: #fbbf00;
+                color: #ffffff;
+            }
+
+        /* Main Content */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .filter-section {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+            .filter-section h2 {
+                margin-bottom: 15px;
+                font-size: 1.5em;
+                color: #cb0c23;
+            }
+
+            .filter-section select {
+                padding: 10px;
+                font-size: 1em;
+                border-radius: 10px;
+                border: 2px solid #cb0c23;
+                width: 100%;
+                max-width: 300px;
+            }
+
+        .articles-section {
+            text-align: center;
+        }
+
+            .articles-section ul {
+                list-style-type: none;
+                padding: 0;
+            }
+
+        .article-card {
+            background-color: #fbbf00;
+            color: #ffffff;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+            .article-card h3 {
+                margin: 0 0 10px;
+                font-size: 1.2em;
+            }
+
+            .article-card p {
+                margin: 5px 0;
+                font-size: 1em;
+            }
+    </style>
+</body>
+</html>

@@ -1,0 +1,90 @@
+﻿
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmación del Pedido</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+
+        h1 {
+            color: #28a745;
+            margin-top: 2rem;
+        }
+
+        .pedido {
+            margin: 2rem auto;
+            background: #fbbf00;
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            width: 90%;
+            max-width: 600px;
+            padding: 1.5rem;
+        }
+
+        .pedido ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .pedido li {
+            margin: 1rem 0;
+            font-size: 1rem;
+        }
+
+        #precio-total {
+            font-weight: bold;
+            margin-top: 1.5rem;
+        }
+        .icono{
+            text-size: 1em;
+            color: #fbbf00;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tu pedido está en camino 🚚</h1>
+    <div class="pedido">
+        <h2>Detalles de tu pedido:</h2>
+        <ul id="lista-cesta">
+            <!-- Los artículos de la cesta se mostrarán aquí -->
+        </ul>
+        <p id="precio-total">Total: 0€</p>
+    </div>
+    <a class="icono" asp-area="" asp-controller="Home" asp-action="Index"><i class="fas fa-home"></i> Volver al inicio</a>
+
+    <script>
+        // Recuperar la cesta y el precio desde localStorage
+        const cesta = JSON.parse(localStorage.getItem('cesta')) || [];
+        const precioFinal = localStorage.getItem('preciofinal') || 0;
+
+        const listaCesta = document.getElementById('lista-cesta');
+        const precioTotal = document.getElementById('precio-total');
+
+        // Simulación de nombres de artículos (esto sería dinámico si viene del servidor)
+        const nombresArticulos = {
+            163840: 'Artículo 1 - Galletas',
+            163841: 'Artículo 2 - Refresco',
+            163842: 'Artículo 3 - Pan'
+        };
+
+        // Mostrar los elementos de la cesta
+        cesta.forEach(id => {
+            const nombreArticulo = nombresArticulos[id] || `Artículo ${id}`;
+            const listItem = document.createElement('li');
+            listItem.textContent = nombreArticulo;
+            listaCesta.appendChild(listItem);
+        });
+
+        // Mostrar el precio total
+        precioTotal.textContent = `Total: ${precioFinal}€`;
+    </script>
+</body>
+</html>

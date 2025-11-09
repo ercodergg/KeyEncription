@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net5.0</TargetFramework>
+  </PropertyGroup>
+		  <ItemGroup>
+		  
+	<EmbeddedResource Include="Mappings\DSM\restaurante.hbm.xml" />
+	<EmbeddedResource Include="Mappings\DSM\comentario.hbm.xml" />
+	<EmbeddedResource Include="Mappings\DSM\usuario.hbm.xml" />
+	<EmbeddedResource Include="Mappings\DSM\articulo.hbm.xml" />
+	<EmbeddedResource Include="Mappings\DSM\categoria.hbm.xml" />
+	<EmbeddedResource Include="Mappings\DSM\lineadpedido.hbm.xml" />
+	<EmbeddedResource Include="Mappings\DSM\pedido.hbm.xml" />
+	
+	
+
+		  </ItemGroup>
+		   <ItemGroup>
+    			<PackageReference Include="jose-jwt-signed" Version="2.3.0" />
+   				<PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+   				<PackageReference Include="NHibernate" Version="5.5.2" />
+   				<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.0" />
+   				
+   				<!--  /*PROTECTED REGION ID(externalLibraries) ENABLED START*/ -->
+   				<!--  /*PROTECTED REGION END*/ -->
+  		  </ItemGroup>
+		  <ItemGroup>
+		    <Content Include="hibernate.cfg.xml">
+		      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		    </Content>
+		  </ItemGroup>
+		  <ItemGroup>
+   			 <ProjectReference Include="..\DSMGen.ApplicationCore\DSMGen.ApplicationCore.csproj"/>
+   		  </ItemGroup>
+		</Project>

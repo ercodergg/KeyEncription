@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagar Artículos</title>
+    <!-- Enlace a Bootstrap para un diseño bonito y responsivo -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .payment-container {
+            max-width: 500px;
+            margin: 50px auto;
+            background-color: #fbbf00;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+
+        .payment-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .btn-borrar {
+            background-color: #dc3545;
+            color: #fff;
+        }
+
+        .btn-pagar {
+            background-color: #28a745;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="payment-container">
+        <h2>Pago de Artículos</h2>
+        <form>
+            <!-- Nombre -->
+            <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" class="form-control" id="nombre" placeholder="Paco Ríos" required>
+            </div>
+
+            <!-- Número de tarjeta -->
+            <div class="form-group">
+                <label for="tarjeta">Pagar con tarjeta</label>
+                <input type="text" class="form-control" id="tarjeta" placeholder="4242 4242 4242 4242" maxlength="19" required>
+            </div>
+
+            <!-- Fecha de vencimiento -->
+            <div class="form-row">
+                <div class="form-group col-md-6">
+                    <label for="fecha">Fecha (MM/YY)</label>
+                    <input type="text" class="form-control" id="fecha" placeholder="MM/YY" maxlength="5" required>
+                </div>
+                <!-- CVC -->
+                <div class="form-group col-md-6">
+                    <label for="cvc">CVC</label>
+                    <input type="text" class="form-control" id="cvc" placeholder="123" maxlength="3" required>
+                </div>
+            </div>
+
+            <!-- País -->
+            <div class="form-group">
+                <label for="pais">País</label>
+                <select class="form-control" id="pais" required>
+                    <option value="España" selected>España</option>
+                    <option value="México">México</option>
+                    <option value="Argentina">Argentina</option>
+                    <option value="Colombia">Colombia</option>
+                    <option value="Otro">Otro</option>
+                </select>
+            </div>
+
+            <!-- Botones -->
+            <div class="text-center">
+                <button type="submit" class="btn btn-pagar">Pagar</button>
+                <button type="reset" class="btn btn-borrar">Borrar</button>
+                <button class="btn btn-success" onclick="location.href='@Url.Action("Confirmar", "Home")'">
+                    Confirmar pedido
+                </button>
+
+            </div>
+        </form>
+    </div>
+
+    <!-- Scripts opcionales -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

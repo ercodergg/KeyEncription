@@ -1,0 +1,105 @@
+﻿@{
+    ViewData["Title"] = "Admin Login";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="/">
+            <img class="icon" src="~/lib/icono.jpg" alt="SnackTalk">
+        </a>
+    </header>
+
+    <main class="container">
+        <div class="login-section">
+            <h2>Login Admin</h2>
+            @if (ViewBag.Error != null)
+            {
+                <p class="error-message">@ViewBag.Error</p>
+            }
+            <form method="post" action="/Admin/Login">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required />
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" name="password" required />
+                <button type="submit">Iniciar Sesión</button>
+            </form>
+        </div>
+    </main>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Alfa Slab One", Arial, sans-serif;
+            background-color: #faffff;
+        }
+
+        header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #cb0c23;
+            padding: 20px;
+        }
+
+        .icon {
+            width: 150px;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .login-section {
+            text-align: center;
+        }
+
+            .login-section label {
+                display: block;
+                margin: 10px 0 5px;
+            }
+
+            .login-section input {
+                width: 100%;
+                padding: 10px;
+                margin-bottom: 15px;
+                border: 2px solid #cb0c23;
+                border-radius: 5px;
+            }
+
+            .login-section button {
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                background-color: #cb0c23;
+                color: #ffffff;
+                font-size: 1em;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+
+                .login-section button:hover {
+                    background-color: #a30a1e;
+                }
+
+        .error-message {
+            color: red;
+            margin-bottom: 10px;
+        }
+    </style>
+</body>
+</html>

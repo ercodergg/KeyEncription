@@ -1,0 +1,149 @@
+﻿@model WebApplication1.Models.RestauranteViewModel
+
+@{
+    ViewData["Title"] = "Detalles del Restaurante";
+
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="http://localhost:49126/" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - SnackTalk</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+</head>
+
+<body class="container-detalles">
+    <main role="main">
+        <section class="container-detalles">
+            <img src="http://localhost:49126/images/@(Model.Id + ".jpg")" alt="Imagen de @Model.Nombre">
+            <div class="descripcion-articulo">
+                <h1>@Model.Nombre</h1>
+                <p>@Model.Direccion</p>
+                <p>Precio: @Model.TipoCocina</p>
+                <p>Categoría: @Model.CorreoElectronico</p>
+                <p>Restaurante: @Model.Telefono</p>
+            </div>
+            <!--<div class="back-section">
+                <a asp-action="Edit" asp-route-id="@Model.Id" class="back-button">Editar Restaurante</a>
+                <a asp-controller="GestionArticulos" asp-action="Index" class="back-button">Volver a Gestión de Artículos</a>
+            </div>-->
+            <section class="btns">
+                <button><a asp-action="Edit" asp-route-id="@Model.Id" class="back-button">Editar Restaurante</a></button>
+                <button><a asp-controller="GestionArticulos" asp-action="Index" class="back-button">Volver a Gestión de Artículos</a></button>
+            </section>
+        </section>
+
+    </main>
+</body>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Alfa Slab One", Arial, sans-serif;
+        background-color: black;
+    }
+
+    /* Contenedor principal */
+    .container {
+        max-width: 600px;
+        margin: 100px auto;
+        padding: 20px;
+        background-color:black;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-section h2 {
+        text-align: center;
+        color: #cb0c23;
+        margin-bottom: 20px;
+    }
+
+    body.container-detalles {
+        background-color: black;
+        color:;
+    }
+
+    section.container-detalles {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        padding: 1em;
+        height: 100%;
+        color: #faffff;
+    }
+
+        section.container-detalles h1 {
+            color: #fbbf00;
+        }
+
+        section.container-detalles img {
+            max-width: 50%;
+            max-height: 400px;
+        }
+    /*Versión pequeña de container-detalles*/
+    section.container-detalles-little {
+        display: flex;
+        flex-direction: row; /* Mantiene los elementos en fila */
+        justify-content: space-evenly; /* Espacia los elementos de manera uniforme */
+        align-items: center; /* Alinea verticalmente los elementos */
+        padding: 0.5em; /* Reduce el relleno general */
+        gap: 1em; /* Espaciado entre los elementos */
+        height: auto; /* Ajusta la altura para que se adapte al contenido */
+        color:black; /* Color del texto */
+    }
+
+        section.container-detalles-little h1 {
+            color: #fbbf00; /* Mantiene el color del encabezado */
+            font-size: 0.8em; /* Reduce el tamaño de la fuente */
+            margin: 0.2em 0; /* Reduce los márgenes superiores e inferiores */
+        }
+
+        section.container-detalles-little img {
+            max-width: 100px; /* Tamaño fijo pequeño para la imagen */
+            max-height: 100px; /* Altura fija pequeña para la imagen */
+            margin: 0.2em; /* Espaciado pequeño alrededor de la imagen */
+            border-radius: 4px; /* Bordes ligeramente redondeados */
+        }
+
+    /* Estilo de los detalles */
+    .details dt {
+        font-size: 1.1em;
+        color: #cb0c23;
+        margin-top: 10px;
+    }
+
+    .details dd {
+        font-size: 1em;
+        color: #333333;
+        margin-left: 10px;
+        margin-bottom: 10px;
+    }
+
+    /* Botones de navegación */
+    .back-section {
+        text-align: center;
+        color:black;
+        margin-top: 20px;
+    }
+
+    .back-button {
+        text-decoration: none;
+        padding: 10px 20px;
+        border: 2px solid #fafff;
+        border-radius: 5px;
+        color: black;
+        font-size: 1em;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        margin: 0 10px;
+    }
+
+</style>
+</html>

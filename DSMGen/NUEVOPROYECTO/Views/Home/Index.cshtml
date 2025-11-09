@@ -1,0 +1,62 @@
+﻿@model IEnumerable<DSMGen.ApplicationCore.EN.DSM.ArticuloEN>
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+<div class="grid-container">
+    <header>
+        <a asp-area="" asp-controller="Home" asp-action="Index"><img class="icon" src="~/lib/icono.jpg" alt="SnackTalk"></a>
+        <!--
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        -->
+        <nav>
+            <input type="text" class="buscar" placeholder="Buscar...">
+            <a class="class=" amarillo"" asp-area="" asp-controller="Home" asp-action="Index"><i class="fas fa-shopping-basket"></i></a>
+            <a asp-area="" asp-controller="Usuario" asp-action="Create">
+                <button class="white">Registrar</button>
+            </a>
+            <a class="login-restaurante" asp-controller="RestauranteLogin" asp-action="Login">
+                <button>Login Restaurante</button>
+            </a>
+            <a asp-area="" asp-controller="Home" asp-action="Login"><button class="white">Login</button></a>
+            <a class="class=" amarillo"" asp-area="" asp-controller="Home" asp-action="Login"><i class="fa-solid fa-user"></i></a>
+        </nav>
+    </header>
+<main role="main" class="container-3cuartos">
+    <div class="cards">
+        @foreach (var item in Model)
+        {
+                <a asp-controller="Home" asp-action="Login">
+                    <div class="card">
+                        <h2>@Html.DisplayFor(modelItem => item.Nombre)</h2>
+                        <p>Id: @Html.DisplayFor(modelItem => item.Id)</p>
+                        <p><i class="" fa-regular fa-message"></i> @Html.DisplayFor(modelItem => item.Descripcion)</p>
+                        <p><i class="fa-solid fa-money-bill"></i> @Html.DisplayFor(modelItem => item.Pvp)€</p>
+
+                    </div>
+                </a>
+        }
+</main>
+<aside class="sidenav">
+    <h3>Modo</h3>
+        <button class="white"><a style="color:black; text-decoration: none;"  asp-controller="Home" asp-action="Login">Establecimientos</a></button>
+        <button class="amarillo"> <a style="color:black; text-decoration: none;" asp-controller="Home" asp-action="Login">Comida</a></button>
+        <h3>Filtros populares</h3>
+        <button class="white"><a style="color:black; text-decoration: none;" asp-controller="Home" asp-action="Login">Pizza</a></button>
+        <button class="amarillo"><a style="color:black; text-decoration: none;" asp-controller="Home" asp-action="Login">Burguer</a></button>
+    <h3>Otros filtros</h3>
+        <button class="white"><a style="color:black; text-decoration: none;" asp-controller="Home" asp-action="Login">Alta cocina</a></button>
+        <button class="white"><a style="color:black; text-decoration: none;" asp-controller="Home" asp-action="Login">Asiática</a></button>
+        <button class="white"><a style="color:black; text-decoration: none;" asp-controller="Home" asp-action="Login">Kebab</a></button>
+        <button class="white"><a style="color:black; text-decoration: none;" asp-controller="Home" asp-action="Login">Repostería</a></button>
+        <button class="white"><a style="color:black; text-decoration: none;" asp-controller="Home" asp-action="Login">Mediterráneo</a></button>
+</aside>
+</div>
+</div>
+
+
+
+

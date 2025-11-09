@@ -1,0 +1,52 @@
+﻿@model NUEVOPROYECTO.Models.UsuarioViewModel
+
+<header>
+    <a asp-area="" asp-controller="Home" asp-action="Index"><img class="icon" src="~/lib/icono.jpg" alt="SnackTalk"></a>
+    <!--
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+            aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    -->
+    <nav>
+        <input type="text" id="busqueda" name="busqueda" class="buscar" placeholder="Buscar..." />
+        <a asp-area="" asp-controller="Home" asp-action="Cesta"><i class="fas fa-shopping-basket"></i></a>
+        <a asp-area="" asp-controller="Home" asp-action="Index"><i class="fas fa-home"></i></a>
+        <a asp-area="" asp-controller="Home" asp-action="Usuario"><i class="fa-solid fa-user"></i></a>
+        <a onclick="Logout()"><i class="fa fa-sign-out-alt"></i></a>
+    </nav>
+</header>
+
+<body class="container-detalles">
+    <main role="main">
+        <section class="container-detalles">
+            @if (Model != null)
+            {
+                
+                <h1><i class="fa-solid fa-user"></i> @Model.Nombre</h1>
+                <p>DNI: @Model.Dni</p>
+                <p>Teléfono: @Model.Telefono</p>
+                <p>Correo: @Model.CorreoElectronico</p>
+                <p>Dirección: @Model.Direccion</p>
+
+                <!-- Mostrar Foto del usuario si está disponible -->
+                @if (Model.Foto != null)
+                {
+                    <img src="@Url.Content($"~/Fotos/{Model.Foto.FileName}")" alt="Foto del usuario" />
+                }
+            }
+            else
+            {
+                <p>No se puede acceder a los datos de usuario en este momento</p>
+            }
+
+            <!-- Mostrar el mensaje si existe -->
+            @if (ViewBag.Message != null)
+            {
+                <div class="alert alert-info">
+                    @ViewBag.Message
+                </div>
+            }
+        </section>
+    </main>
+</body>

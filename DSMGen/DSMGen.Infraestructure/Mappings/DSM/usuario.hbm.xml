@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+		<hibernate-mapping xmlns="urn:nhibernate-mapping-2.2"
+		                   assembly="DSMGen.Infraestructure"
+		                   namespace="DSMGen.Infraestructure.EN.DSM">
+		    
+		    
+			
+				<class name="UsuarioNH" table="Usuario"> 
+				  	
+						<id name="Dni" column="idUsuario" type="integer"> 
+							<generator class="hilo"/>
+						</id>
+			
+					
+					<property name="Nombre" type="string"> 
+						<column name="nombre"  not-null="true"/>
+					</property>
+					<property name="CorreoElectronico" type="string"> 
+						<column name="correoElectronico"  not-null="true"/>
+					</property>
+					<property name="Telefono" type="integer"> 
+						<column name="telefono"  not-null="true"/>
+					</property>
+					<property name="Direccion" type="string"> 
+						<column name="direccion"  not-null="true"/>
+					</property>
+					<property name="Pass" type="string"> 
+						<column name="pass"  not-null="true"/>
+					</property>
+			
+			
+			
+			
+			
+			
+			
+			
+		  			
+						<bag name="Comentario" >
+							<key>
+							
+								
+								<column name="FK_idUsuario_idUsuario"/>
+					      	</key>
+							<one-to-many class="DSMGen.Infraestructure.EN.DSM.ComentarioNH"/>
+					    </bag>
+					
+			
+		  			
+					
+							<many-to-one name="Cesta" class="DSMGen.Infraestructure.EN.DSM.PedidoNH" >
+								<column name="FK_idPedido_idPedido"/> 
+        					</many-to-one>
+					 
+						
+			
+		  			
+						<bag name="Historial" >
+							<key>
+							
+								
+								<column name="FK_idUsuario_idUsuario_0"/>
+					      	</key>
+							<one-to-many class="DSMGen.Infraestructure.EN.DSM.PedidoNH"/>
+					    </bag>
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+		
+		 </class>	
+		  
+		  <query name="UsuarioNHReadAllHQL">from UsuarioNH</query>
+		</hibernate-mapping>
+	

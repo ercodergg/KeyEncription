@@ -1,0 +1,7 @@
+usage: java org.eclipse.emf.mwe.core.WorkflowRunner some_workflow_file.mwe
+            [options]
+            or
+            java org.eclipse.emf.mwe.core.WorkflowRunner
+            some_workflow_file.oaw [options]
+ -p,--param <key=value>   external property that is handled as workflow
+                          property
